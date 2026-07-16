@@ -1,0 +1,45 @@
+{
+  "_comment": "Edit this file to configure the extension without changing code. Reload the extension after changes. See CONFIG.md for full docs.",
+  "version": 1,
+  "license": {
+    "_comment": "Offline license validation: paste hex from 'python manage.py export_license_public_key_hex' (Django license system). Leave empty to use code constant or to disable license activation.",
+    "publicKeyHex": "680c060476dffa2f1f0631544c5ef248c10b3ae134ca83e7235a2fcac271931b"
+  },
+  "branding": {
+    "appName": "FlowMint Recorder",
+    "tagline": "Test Recorder",
+    "upgradeUrl": "https://flowmintofficials.github.io/flowmintdocs/payment.html",
+    "privacyUrl": "https://flowmintofficials.github.io/flowmintdocs/privacy.html",
+    "termsUrl": "",
+    "docsUrl": "https://flowmintofficials.github.io/flowmintdocs/FlowMint_Recorder/user-guide.html",
+    "repoUrl": "https://github.com/flowmint/recorder",
+    "supportUrl": "https://github.com/flowmint/recorder/issues"
+  },
+  "defaults": {
+    "settings": {
+      "recording": {},
+      "selectors": {},
+      "export": {
+        "defaultLanguage": "javascript"
+      },
+      "advanced": {}
+    }
+  },
+  "export": {
+    "_comment": "Open-source build: all export languages are free.",
+    "proLanguages": []
+  },
+  "features": {
+    "proFeaturesList": [],
+    "featureLabels": {},
+    "defaultUnlockedForDev": true
+  },
+  "limits": {
+    "maxActionsPerTest": 0,
+    "maxTestsPerSuite": 0
+  },
+  "aiExport": {
+    "_comment": "Your backend URL that accepts POST with { testName, actions, frameworkId } and returns { code } or { error }. Keep API key on the server.",
+    "endpoint": ""
+  }
+}

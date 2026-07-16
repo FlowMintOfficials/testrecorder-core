@@ -1,0 +1,4 @@
+username,password,role
+alice,secret123,admin
+bob,pass456,user
+charlie,test789,user
